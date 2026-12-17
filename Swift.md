@@ -176,3 +176,13 @@ _All of their images are currently unavailable._
 - ** mixed chart **
 
 ![mixed chart](https://github.com/AAChartModel/loadHtmlCssJsDemo-master/blob/master/AAInfographics/MixedChart.png)
+
+### ParthJadhav's _Liveline Swift_ [🔗](https://github.com/ParthJadhav/liveline-swift)
+
+- **Real-time line chart**
+
+![Liveline Swift line chart in dark mode](https://raw.githubusercontent.com/ParthJadhav/liveline-swift/0.8.0/Media/readme/charts/line-basic-dark.png)
+
+- **Candlestick chart**
+
+![Liveline Swift candlestick chart](https://raw.githubusercontent.com/ParthJadhav/liveline-swift/0.8.0/Media/readme/charts/candle-basic.png)
